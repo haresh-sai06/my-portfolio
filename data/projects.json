@@ -4,12 +4,13 @@
     "name": "Manastej Redesign",
     "category": "Design Concepts",
     "status": "Unofficial concept",
-    "summary": "An unofficial Manastej landing page concept pairing scroll-led storytelling with a botanical 3D head and reduced-motion fallbacks.",
-    "overview": "An unofficial landing page redesign concept built with Next.js 15, React Three Fiber, Three.js, Tailwind CSS v4, GSAP, and Lenis. Its long-form visual story combines scroll-linked scenes with a botanical brain inside a glass head, backed by static and reduced-motion alternatives. The Manastej name, logo, and source copy belong to Manastej; this is an independent design concept, not a commissioned product or a working care service.",
+    "summary": "An unofficial, multi-page Manastej redesign concept with scroll-led storytelling, a botanical 3D visual, and reduced-motion alternatives.",
+    "overview": "An unofficial redesign concept with a motion-led homepage and dedicated Features, For Teams, Individuals, Therapists, Team, and Privacy pages. Built with Next.js 15, React 19, Tailwind CSS 4, GSAP, Lenis, React Three Fiber, Three.js, ShaderGradient, and Liquid Glass JS. Its visual story pairs scroll-linked scenes with a botanical brain inside a glass head, backed by static alternatives for reduced motion or unavailable WebGL. The Manastej name, logo, and source copy belong to Manastej; this is an independent design concept, not a commissioned product or a working care service.",
     "highlights": [
-      "Scroll-driven horizontal feature panels and depth parallax",
-      "Responsive sections with reduced-motion alternatives",
-      "WebGL head scene with static artwork for reduced motion or rendering failure",
+      "Dedicated routes for the homepage, features, teams, individuals, therapists, team, and privacy",
+      "GSAP scroll scenes and Lenis smooth scrolling with reduced-motion alternatives",
+      "React Three Fiber botanical head scene with a static fallback when motion or WebGL is unavailable",
+      "ShaderGradient backgrounds and Liquid Glass JS interface effects",
       "Desktop, mobile, and reduced-motion screenshots documented in the repository"
     ],
     "tags": [
@@ -20,12 +21,14 @@
       "GSAP",
       "Lenis",
       "React Three Fiber",
-      "Three.js"
+      "Three.js",
+      "ShaderGradient",
+      "Liquid Glass JS"
     ],
     "color": "#8FD9C3",
     "href": "/projects/manastej-redesign",
     "repository": "https://github.com/haresh-sai06/manastej-landing-page",
-    "updatedAt": "2026-11-24T08:56:49Z",
+    "updatedAt": "2026-12-03T18:10:49Z",
     "thumbnail": "/thumbnail/generated/manastej-redesign-cover-2026-10.webp"
   },
   {
