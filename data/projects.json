@@ -4,23 +4,25 @@
     "name": "Manastej Marketing Website",
     "category": "Design Concepts",
     "status": "Live website",
-    "summary": "A route-based Next.js marketing website for Manastej, with dedicated pages for wellness, HR, therapists, the team, and blog.",
-    "overview": "A public marketing website implementation for Manastej, using the current source design and page content from Manastej-website-new, wrapped in Next.js as real routes. The site includes Home, Wellness, For HR, Therapists, Team, and Blog pages. It uses Next.js 15, React 19, TypeScript, and CSS. Older paths are redirected or mapped to the current routes.",
+    "summary": "A live Next.js marketing site for Manastej, with its public pages, an App page, and a one-minute scrolling MVP tour.",
+    "overview": "A public marketing website for Manastej built as a Next.js app. The source now includes Home, Wellness, For HR, Therapists, Team, Blog, a blog article, an App page, and a standalone one-minute MVP tour. Its main page design and content come from Manastej-website-new. The MVP tour uses custom HTML, CSS, and JavaScript. Built with Next.js 15, React 19, TypeScript, and CSS.",
     "highlights": [
-      "Six routed pages: Home, Wellness, For HR, Therapists, Team, and Blog",
-      "Legacy URLs redirect to or map onto the current routes",
-      "Source design and page content are based on the Manastej-website-new repository"
+      "Core routes cover Home, Wellness, For HR, Therapists, Team, and Blog, with a separate blog article",
+      "Dedicated App page and a one-minute scrolling MVP product tour",
+      "Desktop and mobile hero visuals use separate image frame sequences",
+      "Main site design and content are based on the Manastej-website-new repository"
     ],
     "tags": [
       "Next.js 15",
       "React 19",
       "TypeScript",
-      "CSS"
+      "CSS",
+      "JavaScript"
     ],
     "color": "#8FD9C3",
     "href": "/projects/manastej-redesign",
     "repository": "https://github.com/haresh-sai06/manastej-landing-page",
-    "updatedAt": "2026-12-08T11:38:57Z",
+    "updatedAt": "2026-12-11T17:28:34Z",
     "thumbnail": "/thumbnail/generated/manastej-redesign-cover-2026-10.webp",
     "demoUrl": "https://manastej-redesign.vercel.app"
   },
