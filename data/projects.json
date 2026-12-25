@@ -1,5 +1,86 @@
 [
   {
+    "id": "graphgauge",
+    "name": "GraphGauge",
+    "category": "AI & ML",
+    "status": "Research prototype",
+    "summary": "A local document question-answering and retrieval evaluation tool comparing vector, hybrid, graph, and agent approaches.",
+    "overview": "GraphGauge asks questions over a user's documents and records evidence for comparing retrieval approaches. Its configurations cover vector retrieval, vector plus BM25 and graph context, and an agent tool loop, with Ollama or Google Vertex AI as model providers. It writes evaluation results, traces, and regression comparisons. The repository includes a 12-case smoke evaluation; its public HotpotQA run is incomplete, so it does not establish a retrieval-quality advantage.",
+    "highlights": [
+      "Compares vector, hybrid vector plus BM25 and graph, and agent-loop configurations",
+      "Supports local Ollama and an optional Google Vertex AI provider",
+      "Stores YAML experiment configuration, traces, results, and regression comparisons",
+      "Includes a 12-case smoke run; the incomplete HotpotQA benchmark is not presented as a quality result"
+    ],
+    "tags": [
+      "Python",
+      "Pydantic",
+      "NumPy",
+      "PyYAML",
+      "Ollama",
+      "Google Vertex AI"
+    ],
+    "color": "#87D8D0",
+    "href": "/projects/graphgauge",
+    "repository": "https://github.com/haresh-sai06/graphgauge",
+    "updatedAt": "2026-12-23T05:21:45Z",
+    "thumbnail": "/thumbnail/generated/graphgauge-cover-2026-12.webp"
+  },
+  {
+    "id": "phalanx",
+    "name": "Phalanx",
+    "category": "Tools & Research",
+    "status": "Working MVP",
+    "summary": "A LangGraph and Playwright web audit agent with a planted-bug regression suite and a separately measured discovery benchmark.",
+    "overview": "A working LangGraph and Playwright agent that crawls an application and produces audit findings. The RideLite benchmark seeds 12 known issues and is a regression suite, not a measure of finding unknown bugs. The repository reports 12/12 planted checks and 20/20 consecutive stability runs; on a separate generic Juice Shop discovery run it found 1 of 10 targets, for 0.10 recall. These results describe the published benchmark runs, not a guarantee of discovery on other sites.",
+    "highlights": [
+      "Compiled LangGraph workflow uses Playwright for browser observation and navigation",
+      "RideLite regression suite reports 12/12 checks against deliberately planted issues",
+      "Published stability run reports 20/20 consecutive passing runs",
+      "Generic Juice Shop discovery benchmark found 1/10 targets, with 0.10 recall"
+    ],
+    "tags": [
+      "Python",
+      "LangGraph",
+      "Playwright",
+      "Flask",
+      "pytest",
+      "OpenAI-compatible LLMs"
+    ],
+    "color": "#C8AEFF",
+    "href": "/projects/phalanx",
+    "repository": "https://github.com/haresh-sai06/phalanx",
+    "updatedAt": "2026-12-21T14:38:17Z",
+    "thumbnail": "/thumbnail/generated/phalanx-cover-2026-10.webp"
+  },
+  {
+    "id": "reel2notes",
+    "name": "Reel2Notes",
+    "category": "AI & ML",
+    "status": "Prototype",
+    "summary": "A local-first pipeline that turns manually supplied tech videos into structured study notes with optional Obsidian and Anki output.",
+    "overview": "Reel2Notes processes manually supplied video files; it does not scrape or download social-media videos. Its staged pipeline transcribes audio with faster-whisper, extracts frames and optional OCR, uses a local Ollama vision-language model for understanding and writing, and validates the resulting notes. Runs and pipeline state are stored locally in SQLite. The repository also includes optional API and browser UI services, Docker Compose configuration, Obsidian publishing, and Anki export. These are local prototype capabilities, not evidence of a hosted service.",
+    "highlights": [
+      "Manual video ingestion with no social-media scraping or downloading",
+      "Staged transcription, frame extraction, optional OCR, and local Ollama processing",
+      "Schema validation, verification steps, retries, and persisted SQLite run state",
+      "Optional FastAPI service and browser UI, Obsidian publishing, and Anki export"
+    ],
+    "tags": [
+      "Python",
+      "Faster-Whisper",
+      "Ollama",
+      "SQLite",
+      "Pydantic",
+      "FastAPI"
+    ],
+    "color": "#E9BD7B",
+    "href": "/projects/reel2notes",
+    "repository": "https://github.com/haresh-sai06/reel2notes",
+    "updatedAt": "2026-12-16T12:08:18Z",
+    "thumbnail": "/thumbnail/generated/reel2notes-cover-2026-12.webp"
+  },
+  {
     "id": "manastej-redesign",
     "name": "Manastej Marketing Website",
     "category": "Design Concepts",
@@ -261,30 +342,6 @@
     "repository": "https://github.com/haresh-sai06/docpilot-rag",
     "updatedAt": "2026-10-19T13:25:08Z",
     "thumbnail": "/thumbnail/generated/docpilot-rag-cover-2026-10.webp"
-  },
-  {
-    "id": "phalanx",
-    "name": "Phalanx",
-    "category": "Tools & Research",
-    "status": "Concept",
-    "summary": "A HackFusion concept for multi-persona agents that audit application flows, security, and usability.",
-    "overview": "A HackFusion 2026 Round 1 concept for autonomous QA. The proposed architecture combines simultaneous synthetic users, code-aware persona generation, and reproducible Playwright findings. Presented as a concept rather than a production service.",
-    "highlights": [
-      "Proposed multi-persona browser sessions",
-      "Cross-user permission and concurrency scenarios",
-      "Code-aware persona generation",
-      "Reproducible findings with Playwright scripts"
-    ],
-    "tags": [
-      "LangGraph",
-      "Playwright",
-      "MCP"
-    ],
-    "color": "#C8AEFF",
-    "href": "/projects/phalanx",
-    "repository": "https://github.com/haresh-sai06/phalanx",
-    "updatedAt": "2026-10-19T13:23:02Z",
-    "thumbnail": "/thumbnail/generated/phalanx-cover-2026-10.webp"
   },
   {
     "id": "aeroops-ml",

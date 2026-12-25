@@ -199,6 +199,22 @@
       "width": 1586,
       "height": 992,
       "prompt": "Use case: stylized-concept. Asset type: portfolio cover, landscape 16:10. Premium editorial 3D illustration with tactile paper, matte surfaces, translucent glass, restrained cinematic lighting, and a near-black graphite backdrop. One recognizable focal subject, readable at thumbnail size. Keep important subjects in the central 70% and both top corners quietly dark for status badges. Conceptual artwork, not an actual website screenshot or evidence of a deployed product. No people, portraits, text, letters, numbers, logos or watermarks. Subject: a personal transaction tracker represented by a slim glass phone-shaped slab, two distinct streams of embossed transaction tokens flowing into a neatly organized physical ledger, and a small fan of notification-shaped cards. Emerald and cool violet accents distinguish incoming and outgoing flows, with restrained studio lighting and no legible financial information. A clean abstract product metaphor, not a fake app interface."
+    },
+    {
+      "project": "graphgauge",
+      "cover": "/thumbnail/generated/graphgauge-cover-2026-12.webp",
+      "original": "exec-7e8f6042-26ff-4406-b89f-14ed580445ee.png",
+      "prompt": "Use case: stylized-concept. Asset type: premium portfolio project cover, single landscape raster artwork, 16:10 aspect ratio. Create a richly detailed editorial 3D illustration with believable tactile paper, brushed metal, and translucent glass, restrained cinematic lighting, a near-black graphite environment with selective luminous accents. Subject: GraphGauge, a local document question-answering and retrieval evaluation tool. Show a small, carefully arranged stack of real paper manuals and notes feeding into three distinct paths: a precise vector lattice, a compact graph of connected entity nodes, and a short ranked stack of cited source cards. The paths converge at a glass gauge dial with a clean needle and a few softly glowing evidence points, communicating comparison and trust measurement without looking like a fake dashboard. Composition: one strong central focal subject and clean silhouette readable at thumbnail size; keep important objects within the central 70%, leave both top corners quietly dark for status badges. Color palette: graphite, muted cyan and mint, with restrained amber evidence highlights. Conceptual artwork only, no suggestion of actual product screenshots. No text, letters, numbers, labels, logos, watermarks, people, or fake UI.",
+      "width": 1586,
+      "height": 992
+    },
+    {
+      "project": "reel2notes",
+      "cover": "/thumbnail/generated/reel2notes-cover-2026-12.webp",
+      "original": "exec-79610a22-5f58-4a2d-8570-74bbdddad764.png",
+      "prompt": "Use case: stylized-concept. Asset type: premium portfolio project cover, single landscape raster artwork, 16:10 aspect ratio. Create a richly detailed editorial 3D illustration with tactile paper, matte metal, and translucent glass, restrained cinematic lighting, a near-black graphite environment with selective luminous accents. Subject: Reel2Notes, a local-first tool that turns manually saved short tech videos into structured study notes. Show a small stack of vertical film frames with abstract nonverbal diagrams, flowing through a compact audio waveform and a few scene thumbnails into a beautifully organized open notebook and linked concept cards. Make the transformation from saved clips to clear, cited learning notes easy to understand at thumbnail size. Keep one strong central focal arrangement, clean silhouette, key objects within the central 70%, and both top corners quietly dark for website status badges. Color palette: graphite, warm ivory paper, muted mint and cyan, restrained amber highlights. Concept artwork only, not a real screenshot. No platform logos, no people, no text, letters, numbers, legible writing, watermarks, or fake UI.",
+      "width": 1586,
+      "height": 992
     }
   ]
 }

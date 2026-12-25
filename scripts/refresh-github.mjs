@@ -3,6 +3,8 @@ import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const githubToken =
+  process.env.CODEX_GITHUB_TOKEN ?? process.env.GH_TOKEN ?? process.env.GITHUB_TOKEN;
 const repositories = [];
 for (let page = 1; ; page++) {
   const response = await fetch(
@@ -11,6 +13,7 @@ for (let page = 1; ; page++) {
       headers: {
         Accept: "application/vnd.github+json",
         "User-Agent": "Haresh-Portfolio-Content-Refresh",
+        ...(githubToken ? { Authorization: `Bearer ${githubToken}` } : {}),
       },
       signal: AbortSignal.timeout(20000),
     },

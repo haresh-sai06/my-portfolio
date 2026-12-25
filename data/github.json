@@ -1,15 +1,42 @@
 {
   "repositories": [
     {
-      "name": "manastej-landing-page",
-      "url": "https://github.com/haresh-sai06/manastej-landing-page",
-      "updatedAt": "2026-12-11T17:28:34Z",
-      "language": "TypeScript"
+      "name": "haresh-sai06",
+      "url": "https://github.com/haresh-sai06/haresh-sai06",
+      "updatedAt": "2026-12-24T07:31:04Z",
+      "description": "GitHub profile README",
+      "language": "Python"
+    },
+    {
+      "name": "graphgauge",
+      "url": "https://github.com/haresh-sai06/graphgauge",
+      "updatedAt": "2026-12-23T05:21:45Z",
+      "description": "Ask questions over your own documents (vector, graph and agent retrieval) and measure whether to trust the answers",
+      "language": "Python"
+    },
+    {
+      "name": "phalanx",
+      "url": "https://github.com/haresh-sai06/phalanx",
+      "updatedAt": "2026-12-21T14:38:17Z",
+      "description": "Autonomous multi-persona QA & security testing swarm - HackFusion 2026",
+      "language": "Python"
     },
     {
       "name": "my-portfolio",
       "url": "https://github.com/haresh-sai06/my-portfolio",
-      "updatedAt": "2026-12-18T17:43:35Z",
+      "updatedAt": "2026-12-18T17:48:17Z",
+      "language": "TypeScript"
+    },
+    {
+      "name": "Reel2Notes",
+      "url": "https://github.com/haresh-sai06/Reel2Notes",
+      "updatedAt": "2026-12-16T12:08:18Z",
+      "language": "Python"
+    },
+    {
+      "name": "manastej-landing-page",
+      "url": "https://github.com/haresh-sai06/manastej-landing-page",
+      "updatedAt": "2026-12-11T17:28:34Z",
       "language": "TypeScript"
     },
     {
@@ -75,13 +102,6 @@
       "updatedAt": "2026-10-19T13:25:08Z",
       "description": "RAG/agent system over the FastAPI docs: BM25 + dense (Qdrant) hybrid retrieval, cross-encoder reranking, LangGraph routing, embedding/response caching, retrieval & generation evals, latency/cost benchmarks",
       "language": "Python"
-    },
-    {
-      "name": "phalanx",
-      "url": "https://github.com/haresh-sai06/phalanx",
-      "updatedAt": "2026-10-19T13:23:02Z",
-      "description": "Autonomous multi-persona QA & security testing swarm - HackFusion 2026",
-      "language": "HTML"
     },
     {
       "name": "aeroops-ml",
